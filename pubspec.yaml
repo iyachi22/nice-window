@@ -1,0 +1,44 @@
+name: nice_window
+description: "Nice Window - A minimal Flutter app for admin access with Google Play Store compliance"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_native_splash: ^2.3.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#1976D2"
+  image: assets/images/nicewindow1.jpg
+  branding: assets/images/nicewindow2.jpg
+  color_dark: "#1976D2"
+  image_dark: assets/images/nicewindow1.jpg
+  branding_dark: assets/images/nicewindow2.jpg
+  android_12:
+    image: assets/images/nicewindow1.jpg
+    icon_background_color: "#1976D2"
+    image_dark: assets/images/nicewindow1.jpg
+    icon_background_color_dark: "#1976D2"
+  android: true
+  ios: false
+  web: false
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: true
